@@ -12,4 +12,4 @@ I enjoy building data-driven solutions and exploring AI applications in real-wor
 - Data Analysis
 - Python
 - Supply Chain Analytics
-- Optimization
+- Optimizatiom
